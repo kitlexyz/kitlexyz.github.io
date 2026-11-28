@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-11-17T00:00:00Z",
+  "updatedAt": "2026-11-29T00:00:00Z",
   "items": [
+    {
+      "id": "notice-20261129-1220",
+      "type": "update",
+      "title": "업데이트 알림",
+      "titleKo": "1.22.0 업데이트 소개",
+      "titleEn": "1.22.0 Update",
+      "titleJa": "1.22.0 アップデート紹介",
+      "titleEs": "Actualización 1.22.0",
+      "titleZhHant": "1.22.0 更新介紹",
+      "titleDe": "1.22.0 Update",
+      "titleFr": "Mise à jour 1.22.0",
+      "body": "Thank you for using Ksteps.",
+      "bodyKo": "애플워치 컴플리케이션 백그라운드 갱신 기능이 추가되었어요.\n\n아이폰 듀오 디스플레이를 최적화했어요.\n\n—Ksteps 개발자 드림—",
+      "bodyEn": "Background refresh support has been added for Apple Watch complications.\n\nWe've optimized the Duo Display on iPhone.\n\n—The Ksteps Developer—",
+      "bodyJa": "Apple Watchのコンプリケーションにバックグラウンド更新機能が追加されました。\n\niPhoneのデュオディスプレイを最適化しました。\n\n—Ksteps開発者より—",
+      "bodyEs": "Se ha añadido la actualización en segundo plano para las complicaciones del Apple Watch.\n\nHemos optimizado la pantalla dúo en el iPhone.\n\n—El desarrollador de Ksteps—",
+      "bodyZhHant": "Apple Watch 複雜功能新增了背景更新功能。\n\n我們優化了 iPhone 上的雙顯示畫面。\n\n—Ksteps 開發者敬上—",
+      "bodyDe": "Die Apple Watch-Komplikationen unterstützen jetzt die Hintergrundaktualisierung.\n\nWir haben das Duo-Display auf dem iPhone optimiert.\n\n—Der Ksteps-Entwickler—",
+      "bodyFr": "L’actualisation en arrière-plan est désormais disponible pour les complications de l’Apple Watch.\n\nNous avons optimisé le double affichage sur iPhone.\n\n—Le développeur de Ksteps—",
+      "link": null,
+      "minVersion": null,
+      "maxVersion": null,
+      "isPinned": false,
+      "publishedAt": "2026-11-29T00:00:00Z"
+    },
     {
       "id": "notice-20261117-1210",
       "type": "update",
